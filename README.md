@@ -1,6 +1,6 @@
 # public-utility-regression-model
 Hotazel Steam Forecasting — AFM 244 Week 11
-Created by Aarya Desai | Client: Chapman Wealth Management Fund
+Created by Pranav | Client: Chapman Wealth Management Fund
 
 Project Overview
 This notebook builds a time series revenue forecasting model using quarterly sales data for publicly traded companies. The primary focus is Apple Inc. (AAPL), with Nintendo Co. Ltd. (NTDOY) as a participation activity.
